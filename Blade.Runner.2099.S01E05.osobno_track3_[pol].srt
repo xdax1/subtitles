@@ -1,0 +1,2152 @@
+﻿1
+00:00:00,209 --> 00:00:02,586
+Meksyk to miasto przyszłości.
+
+2
+00:00:02,670 --> 00:00:03,754
+POPRZEDNIO
+
+3
+00:00:03,838 --> 00:00:05,131
+- Gdzie są wszyscy?
+- Kto?
+
+4
+00:00:05,214 --> 00:00:07,883
+- Ktokolwiek.
+- Tyle zostało z tego miasta.
+
+5
+00:00:07,967 --> 00:00:09,343
+Szukają wspomnienia Tyrella.
+
+6
+00:00:09,427 --> 00:00:11,887
+Sprzedaliśmy jego maskę wspomnieniową.
+
+7
+00:00:11,971 --> 00:00:13,013
+Helena.
+
+8
+00:00:13,097 --> 00:00:14,765
+Skąd to, kurwa, masz?
+
+9
+00:00:14,849 --> 00:00:15,766
+Marian?
+
+10
+00:00:16,475 --> 00:00:19,103
+Oni mogą wygrać wojnę,
+którą przegraliście.
+
+11
+00:00:19,186 --> 00:00:21,605
+Ale to już moja ostatnia szansa,
+
+12
+00:00:22,440 --> 00:00:24,275
+by przekazać im wspomnienie.
+
+13
+00:00:29,697 --> 00:00:30,865
+Wiem, kim jesteś.
+
+14
+00:00:30,948 --> 00:00:31,949
+Wytwórcą.
+
+15
+00:00:32,032 --> 00:00:33,409
+Kim była twoja matka?
+
+16
+00:00:33,492 --> 00:00:34,952
+Helena nas wychowała.
+
+17
+00:00:35,703 --> 00:00:36,620
+Nie dotykaj go!
+
+18
+00:00:36,704 --> 00:00:38,372
+Czyli to jego ukrywasz?
+
+19
+00:00:38,456 --> 00:00:39,665
+Gdzie się udacie?
+
+20
+00:00:39,749 --> 00:00:40,875
+Coś sobie znajdziemy.
+
+21
+00:00:40,958 --> 00:00:42,001
+Znaleźliście.
+
+22
+00:00:42,084 --> 00:00:44,962
+- Znasz Marka?
+- Testuję wszystkich pracowników.
+
+23
+00:00:45,045 --> 00:00:46,255
+Zrobiłam coś nie tak?
+
+24
+00:00:46,338 --> 00:00:50,634
+Marek odwiedzał miejsca,
+których nie powinien. Wiesz, dokąd latał?
+
+25
+00:00:50,718 --> 00:00:52,136
+Bywał w drukarniach.
+
+26
+00:00:52,928 --> 00:00:54,263
+Gdzie jest Marek?
+
+27
+00:00:54,346 --> 00:00:55,931
+Tu nie ma żadnego Marka.
+
+28
+00:00:56,015 --> 00:00:58,434
+Ktoś pewnie chciał cię okraść.
+
+29
+00:00:58,517 --> 00:00:59,602
+Czemu uciekłeś?
+
+30
+00:00:59,685 --> 00:01:02,313
+Wspomnienie Tyrella
+może przedłużyć nam życie.
+
+31
+00:01:02,396 --> 00:01:04,940
+Pierwszy model, Nexus-1,
+miał dosięgnąć gwiazd.
+
+32
+00:01:05,024 --> 00:01:06,400
+Mieliśmy umrzeć.
+
+33
+00:01:14,408 --> 00:01:18,245
+Wiesz, jakie to uczucie. Utracić kogoś.
+
+34
+00:01:18,996 --> 00:01:20,164
+A nie powinnaś.
+
+35
+00:02:20,641 --> 00:02:21,517
+NA MOTYWACH POWIEŚCI PHILIPA K. DICKA
+
+36
+00:02:21,600 --> 00:02:22,560
+CZY ANDROIDY ŚNIĄ O ELEKTRYCZNYCH OWCACH?
+
+37
+00:03:11,275 --> 00:03:16,155
+DOLINA MATANUSKA, ALASKA
+ROK 2097
+
+38
+00:03:22,828 --> 00:03:24,246
+Kandydatko Greto.
+
+39
+00:03:25,122 --> 00:03:26,624
+Wracaj na miejsce.
+
+40
+00:03:26,707 --> 00:03:27,791
+No już.
+
+41
+00:03:27,875 --> 00:03:29,460
+Musimy odebrać pozostałych.
+
+42
+00:03:33,088 --> 00:03:35,799
+Witam. Masz do mnie mówić „milordzie”.
+
+43
+00:03:40,971 --> 00:03:42,181
+Witam.
+
+44
+00:03:46,644 --> 00:03:49,355
+MILORD
+
+45
+00:04:32,940 --> 00:04:37,987
+Stavitel Voight i Lurie Kampff
+założyli ten instytut w 2006 roku po tym,
+
+46
+00:04:38,070 --> 00:04:42,574
+jak opracowali test pozwalający
+odróżnić replikantów od ludzi.
+
+47
+00:04:43,909 --> 00:04:46,328
+Test Voighta-Kampffa na empatię.
+
+48
+00:04:48,122 --> 00:04:51,875
+Po zdelegalizowaniu replikantów
+używano go do wykrywania nas.
+
+49
+00:04:52,584 --> 00:04:54,420
+Jesteśmy tak podobni do ludzi,
+
+50
+00:04:54,503 --> 00:04:57,256
+że różnimy się
+niemal wyłącznie brakiem empatii.
+
+51
+00:04:57,965 --> 00:05:00,217
+Czemu replikanci nie mają empatii?
+
+52
+00:05:00,300 --> 00:05:02,177
+Jesteście robotami?
+
+53
+00:05:02,261 --> 00:05:05,222
+Jesteśmy organicznymi,
+fizycznymi istotami. Jak ty.
+
+54
+00:05:05,305 --> 00:05:06,932
+Wiesz, co to słowo oznacza?
+
+55
+00:05:07,016 --> 00:05:08,225
+„Empatia”?
+
+56
+00:05:09,768 --> 00:05:12,062
+Gdy się komuś współczuje.
+
+57
+00:05:12,688 --> 00:05:14,523
+Jak stanie mu się krzywda.
+
+58
+00:05:14,606 --> 00:05:17,735
+Empatia to złożona zdolność emocjonalna.
+
+59
+00:05:17,818 --> 00:05:21,321
+Polega na dostrzeganiu
+i głębokim rozumieniu
+
+60
+00:05:21,405 --> 00:05:24,033
+stanów emocjonalnych innej istoty.
+
+61
+00:05:24,116 --> 00:05:28,662
+Brak dzieciństwa sprawia, że replikanci
+nie wykształcają empatii tak jak wy.
+
+62
+00:05:28,746 --> 00:05:32,207
+W waszych domach.
+Z waszymi rodzinami i rówieśnikami.
+
+63
+00:05:33,042 --> 00:05:37,963
+Ale teraz, nadzorując waszą populację,
+spędzamy wśród was więcej czasu.
+
+64
+00:05:38,047 --> 00:05:40,424
+Powstaje ryzyko zarażenia się emocjami.
+
+65
+00:05:40,507 --> 00:05:42,718
+Empatia to nabyta wrażliwość.
+
+66
+00:05:42,801 --> 00:05:46,013
+Uczucia wobec was utrudniłyby policji
+dobre wykonywanie pracy.
+
+67
+00:05:49,683 --> 00:05:51,435
+Dobrze wykonana praca to jaka?
+
+68
+00:05:54,855 --> 00:05:57,066
+Taka, po której nas wypuścicie?
+
+69
+00:05:57,149 --> 00:05:59,818
+Tak, wtedy będziecie mogli stąd odejść.
+
+70
+00:06:04,990 --> 00:06:07,242
+Zostawiłam Milorda pod siedzeniem!
+
+71
+00:06:09,828 --> 00:06:11,497
+Wydaje odgłosy.
+
+72
+00:06:11,580 --> 00:06:12,915
+Jest pod siedzeniem.
+
+73
+00:06:12,998 --> 00:06:14,458
+Szofer już odleciał.
+
+74
+00:06:14,541 --> 00:06:16,418
+Proszę, mama mi go zrobiła.
+
+75
+00:06:24,802 --> 00:06:26,011
+Rozczarowanie.
+
+76
+00:06:26,095 --> 00:06:27,387
+Radość.
+
+77
+00:06:29,973 --> 00:06:30,808
+Strach.
+
+78
+00:06:30,891 --> 00:06:31,850
+Lęk.
+
+79
+00:06:33,352 --> 00:06:34,436
+Niepokój.
+
+80
+00:06:36,021 --> 00:06:36,897
+Nieśmiałość.
+
+81
+00:06:38,107 --> 00:06:38,941
+Szczęście.
+
+82
+00:06:39,942 --> 00:06:41,026
+Trwoga.
+
+83
+00:06:44,655 --> 00:06:45,697
+Troska.
+
+84
+00:06:48,700 --> 00:06:50,661
+- Szok.
+- Ekscytacja.
+
+85
+00:06:50,744 --> 00:06:52,329
+Dezorientacja.
+
+86
+00:06:56,458 --> 00:06:57,459
+Strach.
+
+87
+00:06:58,710 --> 00:07:00,045
+Pobudzenie.
+
+88
+00:07:00,129 --> 00:07:01,213
+A to co?
+
+89
+00:07:04,091 --> 00:07:05,968
+Nie znam tej emocji.
+
+90
+00:07:11,348 --> 00:07:13,308
+Replikant czuje zawstydzenie.
+
+91
+00:07:14,059 --> 00:07:15,978
+To musisz zaznaczyć na Indeksie,
+
+92
+00:07:16,061 --> 00:07:18,814
+bo zawstydzenie, podobnie jak empatia,
+
+93
+00:07:18,897 --> 00:07:21,233
+jest niemal wyłącznie ludzką emocją.
+
+94
+00:07:21,316 --> 00:07:22,234
+Lęk.
+
+95
+00:07:31,827 --> 00:07:33,036
+Frustracja.
+
+96
+00:07:43,505 --> 00:07:45,591
+Rozpoczynamy egzamin praktyczny.
+
+97
+00:07:47,426 --> 00:07:48,635
+Mogę już zacząć?
+
+98
+00:07:49,386 --> 00:07:50,387
+Proszę pani?
+
+99
+00:07:51,680 --> 00:07:52,681
+Śmiało.
+
+100
+00:08:00,147 --> 00:08:01,982
+„Przyjaciel ma dobre wieści.
+
+101
+00:08:03,692 --> 00:08:05,068
+Świętujesz z nim?”
+
+102
+00:08:05,152 --> 00:08:06,445
+Jeśli nalega.
+
+103
+00:08:12,451 --> 00:08:14,077
+„Ktoś siedzi samotnie.
+
+104
+00:08:14,995 --> 00:08:16,413
+Wygląda na smutnego.
+
+105
+00:08:17,664 --> 00:08:18,665
+Siadasz obok?”
+
+106
+00:08:18,749 --> 00:08:20,250
+Nie sądzę.
+
+107
+00:08:22,002 --> 00:08:24,004
+„Dziecko dostaje klapsa od matki.
+
+108
+00:08:24,880 --> 00:08:26,423
+Stajesz, by mu pomóc?”
+
+109
+00:08:26,506 --> 00:08:27,591
+Nie znam ich.
+
+110
+00:08:28,717 --> 00:08:30,761
+„Wynająłeś przyjaciela do pracy.
+
+111
+00:08:31,803 --> 00:08:32,888
+Popełnia błąd.
+
+112
+00:08:35,474 --> 00:08:37,851
+Łatwo ci zachować bezstronność?”
+
+113
+00:08:38,477 --> 00:08:39,728
+Bezstronność?
+
+114
+00:08:40,729 --> 00:08:42,105
+Co to oznacza?
+
+115
+00:08:42,940 --> 00:08:44,650
+Nie…
+
+116
+00:08:45,943 --> 00:08:46,985
+Sprawdzę.
+
+117
+00:08:56,203 --> 00:08:57,663
+Nie podoba mi się tu.
+
+118
+00:08:59,706 --> 00:09:02,084
+Wydaje mi się, że tobie też.
+
+119
+00:09:06,255 --> 00:09:09,091
+Bezstronność oznacza
+równe traktowanie każdego.
+
+120
+00:09:49,589 --> 00:09:50,799
+Witam.
+
+121
+00:09:50,882 --> 00:09:52,426
+Szofer go dla mnie znalazł.
+
+122
+00:09:54,970 --> 00:09:56,138
+Dziękuję.
+
+123
+00:10:16,867 --> 00:10:18,994
+Oddała mi moją zabawkę.
+
+124
+00:10:20,287 --> 00:10:22,080
+Czy to część testu?
+
+125
+00:10:23,623 --> 00:10:24,624
+Idziemy.
+
+126
+00:10:48,273 --> 00:10:51,860
+Gdy widzisz, że ktoś zmaga się
+z niemożliwym zadaniem,
+
+127
+00:10:51,943 --> 00:10:53,320
+oferujesz mu pomoc?
+
+128
+00:10:54,863 --> 00:10:56,698
+Nie, jeśli jest niemożliwe.
+
+129
+00:11:01,203 --> 00:11:03,413
+Słyszysz kłótnię sąsiadów przez ścianę.
+
+130
+00:11:03,872 --> 00:11:05,707
+Idziesz sprawdzić, co się stało?
+
+131
+00:11:06,249 --> 00:11:07,709
+Ignoruję ich.
+
+132
+00:11:17,803 --> 00:11:21,098
+Dziecko upada na ziemię.
+Pomagasz mu wstać?
+
+133
+00:11:23,266 --> 00:11:24,684
+Samo wstanie.
+
+134
+00:11:25,936 --> 00:11:27,437
+Jesteś bezstronna?
+
+135
+00:11:28,522 --> 00:11:30,524
+Łatwo ci zachować bezstronność?
+
+136
+00:11:36,405 --> 00:11:38,198
+Wszystko jest kwestią praktyki.
+
+137
+00:11:47,332 --> 00:11:49,334
+Spakuj swoje rzeczy.
+
+138
+00:11:50,794 --> 00:11:52,212
+Dobrze mi poszło?
+
+139
+00:12:10,021 --> 00:12:11,523
+Transport już czeka.
+
+140
+00:12:12,232 --> 00:12:14,109
+Mogę pożegnać się z nauczycielką?
+
+141
+00:12:14,192 --> 00:12:15,610
+Już stąd wyszła.
+
+142
+00:12:18,864 --> 00:12:20,073
+Chcę do domu.
+
+143
+00:12:22,033 --> 00:12:23,952
+Rodzice dostali zapłatę.
+
+144
+00:12:25,620 --> 00:12:27,456
+Przydzielono cię do Los Angeles.
+
+145
+00:13:10,290 --> 00:13:12,334
+Znajdujesz dziecko pod drzwiami.
+
+146
+00:13:12,792 --> 00:13:14,794
+Płacze. Co robisz?
+
+147
+00:13:15,670 --> 00:13:16,880
+Zostawiam je.
+
+148
+00:13:17,547 --> 00:13:19,508
+Nie jest moje.
+
+149
+00:13:19,591 --> 00:13:22,427
+Nakrywasz współpracowników
+na pocałunku. Przestają.
+
+150
+00:13:22,511 --> 00:13:23,720
+Wychodzisz?
+
+151
+00:13:23,803 --> 00:13:26,932
+Jeśli powinnam tam być, to zostaję.
+
+152
+00:13:30,060 --> 00:13:33,522
+Gdy patrzysz, jak ktoś umiera,
+trzymasz go za rękę?
+
+153
+00:13:34,314 --> 00:13:35,315
+Nie.
+
+154
+00:13:37,108 --> 00:13:40,529
+Umierający prosi,
+byś ujęła jego dłoń. Robisz to?
+
+155
+00:13:40,612 --> 00:13:42,239
+Jeśli mnie o to poprosi.
+
+156
+00:13:46,076 --> 00:13:47,327
+Marek poprosił?
+
+157
+00:13:49,496 --> 00:13:51,248
+Trzymałaś go po śmierci?
+
+158
+00:13:57,629 --> 00:13:58,880
+Za długo to trwa.
+
+159
+00:13:58,964 --> 00:14:02,008
+Muszę dziś sprawdzić na tobie
+więcej pytań.
+
+160
+00:14:06,096 --> 00:14:08,390
+Nie wiedziałaś, gdzie był Marek.
+
+161
+00:14:09,599 --> 00:14:11,768
+A i tak wysłałaś mnie do drukarni.
+
+162
+00:14:13,603 --> 00:14:14,980
+Osa siada ci na dłoni…
+
+163
+00:14:15,063 --> 00:14:16,815
+Wiedziałaś, że go tam nie ma.
+
+164
+00:14:16,898 --> 00:14:19,859
+- Osa cię żądli.
+- Przestań ze mną pogrywać.
+
+165
+00:14:19,943 --> 00:14:21,152
+Co ci powiedział?
+
+166
+00:14:22,237 --> 00:14:24,239
+Widziałam, że coś do ciebie mówił.
+
+167
+00:14:26,074 --> 00:14:28,201
+Marek nie powiedział mi nic ważnego.
+
+168
+00:14:28,952 --> 00:14:30,245
+Nikt mi nie mówi.
+
+169
+00:14:35,584 --> 00:14:37,961
+Zachowasz pamięć o zmarłym bliskim?
+
+170
+00:14:38,044 --> 00:14:39,421
+Jeśliby tego chciał.
+
+171
+00:14:41,131 --> 00:14:42,841
+Ktoś cię wspomni, gdy umrzesz?
+
+172
+00:14:42,924 --> 00:14:45,677
+To już ich wybór, nie mój.
+
+173
+00:14:46,761 --> 00:14:50,599
+Mając jedno niemożliwe życzenie,
+chciałabyś uniknąć śmierci?
+
+174
+00:14:51,725 --> 00:14:53,810
+Nie wierzę w rzeczy niemożliwe.
+
+175
+00:14:55,604 --> 00:14:56,813
+Boisz się śmierci?
+
+176
+00:14:58,273 --> 00:14:59,190
+Nie.
+
+177
+00:16:39,416 --> 00:16:40,750
+Dokąd się wybierasz?
+
+178
+00:16:46,923 --> 00:16:49,843
+Złożyć wspomnienia,
+które przywiozłyśmy z Meksyku.
+
+179
+00:16:51,177 --> 00:16:54,681
+Nie ma tego, którego szukał Marek,
+ale mogą nas naprowadzić.
+
+180
+00:16:54,764 --> 00:16:56,516
+I tak muszę je zanieść na dół.
+
+181
+00:16:56,599 --> 00:17:00,019
+Leć do rodziarni
+i każ technikowi je odtworzyć.
+
+182
+00:17:22,959 --> 00:17:24,919
+Identyfikacja głosowa.
+
+183
+00:17:25,003 --> 00:17:27,213
+Funkcjonariuszka JT-67.3.
+
+184
+00:17:28,214 --> 00:17:29,424
+Dziękuję.
+
+185
+00:17:59,120 --> 00:18:00,413
+Wynocha stąd.
+
+186
+00:18:16,137 --> 00:18:18,264
+- Mnie też wyrzucisz?
+- Przestań.
+
+187
+00:18:20,058 --> 00:18:20,892
+Spójrz.
+
+188
+00:18:24,896 --> 00:18:26,314
+To zdjęcie mamy z…
+
+189
+00:18:27,148 --> 00:18:28,191
+Skąd to masz?
+
+190
+00:18:28,566 --> 00:18:29,776
+Z Meksyku.
+
+191
+00:18:34,197 --> 00:18:36,950
+Widziałeś ją z czymś takim?
+
+192
+00:18:38,743 --> 00:18:41,120
+Helena ją miała. A potem sprzedała.
+
+193
+00:18:42,789 --> 00:18:44,457
+Na co jej ona była?
+
+194
+00:18:44,541 --> 00:18:46,501
+Tylko kupiec Bebeta to wie.
+
+195
+00:18:46,584 --> 00:18:49,128
+Każe mi znaleźć wspomnienie do tej maski.
+
+196
+00:18:49,212 --> 00:18:50,588
+To musisz zapytać Raya.
+
+197
+00:18:50,672 --> 00:18:53,466
+- Kogo?
+- To on jest kupcem.
+
+198
+00:18:54,509 --> 00:18:55,885
+Skąd to wiesz?
+
+199
+00:18:56,719 --> 00:18:58,054
+Bebeto nas zapoznał.
+
+200
+00:18:58,137 --> 00:18:59,597
+Wyszedłeś na miasto?
+
+201
+00:19:00,306 --> 00:19:03,059
+Dzięki Rayowi nie muszę już
+tkwić w mieszkaniu.
+
+202
+00:19:03,142 --> 00:19:05,019
+- Mówił ci o Meksyku?
+- Ale co?
+
+203
+00:19:06,062 --> 00:19:08,648
+- Nic tam nie ma.
+- Widzę, że jest!
+
+204
+00:19:08,731 --> 00:19:10,358
+Skąd wiesz?
+
+205
+00:19:10,441 --> 00:19:13,695
+Byłam tam. Nikt się nie ostał.
+Nie ma warunków do życia.
+
+206
+00:19:13,778 --> 00:19:16,364
+Wizy to bilet w jedną stronę do kolonii.
+
+207
+00:19:16,906 --> 00:19:18,533
+To gdzie się udamy?
+
+208
+00:19:19,325 --> 00:19:20,326
+Nigdzie.
+
+209
+00:19:21,202 --> 00:19:22,829
+Nie mamy gdzie się udać.
+
+210
+00:19:41,764 --> 00:19:43,308
+Ray na pewno tam będzie?
+
+211
+00:19:43,391 --> 00:19:46,769
+Blue twierdzi,
+że on musi codziennie tam chodzić.
+
+212
+00:19:46,853 --> 00:19:48,563
+Żeby się zaaklimatyzować.
+
+213
+00:19:48,980 --> 00:19:50,523
+Czyli nie jest z Los Angeles?
+
+214
+00:19:50,607 --> 00:19:54,736
+Ray pracuje w imporcie.
+Ciągle kursuje między Ziemią a koloniami.
+
+215
+00:19:55,612 --> 00:19:56,821
+Co tu przywozi?
+
+216
+00:19:59,449 --> 00:20:00,909
+Serio nie wiesz?
+
+217
+00:20:00,992 --> 00:20:02,535
+Nie gadamy o tym.
+
+218
+00:20:04,329 --> 00:20:07,040
+Gdybym go posłuchała i przyjęła te wizy,
+
+219
+00:20:07,123 --> 00:20:09,417
+wylądowałabym z Eliasem w kolonii.
+
+220
+00:20:24,390 --> 00:20:25,767
+A co z Heleną?
+
+221
+00:20:26,726 --> 00:20:29,187
+Wspominał kiedyś o niej?
+
+222
+00:20:29,270 --> 00:20:30,688
+Że się mną opiekowała?
+
+223
+00:20:40,198 --> 00:20:42,033
+Ray nie wspomniał o Meksyku.
+
+224
+00:20:43,743 --> 00:20:46,412
+Więc wszelkie pytania,
+które do niego masz,
+
+225
+00:20:47,664 --> 00:20:48,915
+mam też ja.
+
+226
+00:20:59,425 --> 00:21:03,012
+Trochę kiepsko się czuję w tym tygodniu.
+
+227
+00:21:03,096 --> 00:21:07,892
+Ale tu, w Meksyku, jak zwykle
+możemy podziękować za to los cielos.
+
+228
+00:21:07,976 --> 00:21:10,103
+Czas na codzienny horoskop.
+
+229
+00:21:10,186 --> 00:21:11,145
+NA ŻYWO
+
+230
+00:21:11,229 --> 00:21:12,939
+Przykro mi to mówić, Wodniku,
+
+231
+00:21:13,022 --> 00:21:15,900
+ale zaćmienie wywrze zły wpływ
+na twoje relaciones.
+
+232
+00:21:15,984 --> 00:21:17,694
+Koniec tej sielanki.
+
+233
+00:21:17,777 --> 00:21:20,947
+Lepiej spraw sobie kalosze,
+bo wejdziesz na grząski grunt.
+
+234
+00:21:21,030 --> 00:21:24,867
+I nie bagatelizuj tego,
+bo Merkury właśnie wszedł w Skorpiona.
+
+235
+00:21:24,951 --> 00:21:26,869
+Teraz kolej na Barana.
+
+236
+00:21:26,953 --> 00:21:31,040
+Przychylne niebiosa
+wzięły na celownik twoją skarbonkę,
+
+237
+00:21:31,124 --> 00:21:36,504
+bo księżyc w nowiu nad Meksykiem
+sypnie ci dziś mucho, mucho más dinero.
+
+238
+00:21:36,587 --> 00:21:39,674
+Nie wiem, jak tam twój dom, ale ja wciąż…
+
+239
+00:22:16,711 --> 00:22:19,255
+- Hej.
+- Usługi i cennik są na ścianie.
+
+240
+00:22:19,338 --> 00:22:22,175
+Z której kolonii wracacie
+lub do której lecicie?
+
+241
+00:22:22,258 --> 00:22:25,178
+Witalizacja. Wiem, że masz
+za sobą długą podróż.
+
+242
+00:22:25,261 --> 00:22:29,432
+Ale zaraz ustabilizujemy
+twoje funkcje życiowe. Potrzebujesz…
+
+243
+00:22:29,515 --> 00:22:30,767
+Co jest?
+
+244
+00:22:32,143 --> 00:22:36,773
+Ten gość w pomieszczeniu obok.
+Spotkałam go wczoraj.
+
+245
+00:22:36,856 --> 00:22:38,316
+Mieszka z Olwen.
+
+246
+00:22:38,399 --> 00:22:40,151
+Pracuje tu.
+
+247
+00:22:40,234 --> 00:22:43,029
+Będzie wiedział,
+że powinnam być teraz z Olwen.
+
+248
+00:22:43,112 --> 00:22:45,031
+To co, spadamy stąd?
+
+249
+00:22:45,948 --> 00:22:47,408
+Później poszukamy Raya.
+
+250
+00:22:50,912 --> 00:22:52,288
+Idź przede mną.
+
+251
+00:23:14,227 --> 00:23:16,813
+Potrzebujesz czegoś z większym kopem.
+
+252
+00:23:24,779 --> 00:23:26,239
+Jest tutaj?
+
+253
+00:23:26,823 --> 00:23:27,907
+Nie.
+
+254
+00:23:28,866 --> 00:23:31,244
+Tu są ludzie przylatujący z Mekkis.
+
+255
+00:23:31,327 --> 00:23:33,079
+Ray właśnie wrócił z Yabai.
+
+256
+00:23:34,288 --> 00:23:36,499
+Pewnie jest w gabinecie zabiegowym.
+
+257
+00:24:01,649 --> 00:24:02,984
+Perfuzja.
+
+258
+00:24:03,067 --> 00:24:05,194
+Coś jak sanguis.
+
+259
+00:24:05,278 --> 00:24:06,863
+Pluskanie plazmy.
+
+260
+00:24:06,946 --> 00:24:09,073
+Tym się dziś zajmiemy.
+
+261
+00:24:09,657 --> 00:24:12,201
+Twoje ciało musi zmienić rytm,
+
+262
+00:24:13,202 --> 00:24:16,998
+by pozbyć się skażenia,
+które do ciebie przywarło.
+
+263
+00:24:50,573 --> 00:24:52,825
+Ja najpierw pomówię z Rayem.
+
+264
+00:24:53,409 --> 00:24:54,994
+Myślisz, że mnie skrzywdzi?
+
+265
+00:24:55,077 --> 00:24:58,122
+- To spotkało Marian?
+- Nic o niej nie wiem.
+
+266
+00:24:58,206 --> 00:25:00,291
+Stoję tu.
+
+267
+00:25:00,374 --> 00:25:01,542
+A ona nie.
+
+268
+00:25:07,715 --> 00:25:09,717
+Poznałeś Raya po zakończeniu walk.
+
+269
+00:25:11,177 --> 00:25:12,637
+Co wtedy robiłeś?
+
+270
+00:25:13,554 --> 00:25:14,889
+Próbowałem przeżyć.
+
+271
+00:25:15,681 --> 00:25:17,433
+Szukałem różnych gratów.
+
+272
+00:25:18,392 --> 00:25:19,393
+Sprzedawałem je.
+
+273
+00:25:21,145 --> 00:25:23,773
+A potem Ray kazał ci
+zatrudnić się w urzędzie?
+
+274
+00:25:23,856 --> 00:25:26,442
+Nie. Już tam pracowałem, gdy go poznałem.
+
+275
+00:25:27,193 --> 00:25:30,529
+Słał mi ludzi, a ja miałem im
+dobierać tożsamość.
+
+276
+00:25:33,241 --> 00:25:34,867
+Takich jak ja.
+
+277
+00:25:34,951 --> 00:25:37,078
+Tylko tyle mogę zrobić.
+
+278
+00:25:37,161 --> 00:25:38,371
+Jak na razie.
+
+279
+00:25:40,206 --> 00:25:42,333
+Walczyłeś już na jednej wojnie.
+
+280
+00:25:42,416 --> 00:25:43,417
+Przegraliśmy ją.
+
+281
+00:25:44,126 --> 00:25:46,170
+Tamto miasto nigdy już nie wróci.
+
+282
+00:25:46,254 --> 00:25:47,546
+Nie. Wróci.
+
+283
+00:25:48,130 --> 00:25:51,133
+Myślisz, że narażałbym cię,
+gdybym w to nie wierzył?
+
+284
+00:26:08,526 --> 00:26:09,652
+Zaczekaj.
+
+285
+00:26:10,778 --> 00:26:11,862
+Zostań tu.
+
+286
+00:26:11,946 --> 00:26:13,406
+Miałem iść pierwszy.
+
+287
+00:26:13,489 --> 00:26:16,200
+Nie wpuść tu gościa,
+który mieszka z Olwen.
+
+288
+00:26:38,723 --> 00:26:39,890
+Jesteś Ray.
+
+289
+00:26:49,150 --> 00:26:50,443
+Cora.
+
+290
+00:26:54,488 --> 00:26:56,240
+Odnalazłaś Helenę.
+
+291
+00:27:04,081 --> 00:27:05,791
+Wiedziałeś, że mnie wychowała.
+
+292
+00:27:05,875 --> 00:27:08,002
+Tak. Szukaliśmy jej.
+
+293
+00:27:08,085 --> 00:27:11,505
+Mieliśmy tylko zdjęcie z satelity Dalmaar.
+
+294
+00:27:12,631 --> 00:27:14,800
+Była na plaży z dwójką dzieci.
+
+295
+00:27:15,718 --> 00:27:17,470
+Ale zanim do niej dotarliśmy,
+
+296
+00:27:18,637 --> 00:27:19,930
+już was nie było.
+
+297
+00:27:21,474 --> 00:27:23,976
+Nie wiedzieliśmy, gdzie się podziała.
+
+298
+00:27:24,727 --> 00:27:27,772
+Co spotkało ją i te dzieci.
+
+299
+00:27:31,817 --> 00:27:33,235
+Nie patrz w światło.
+
+300
+00:27:34,236 --> 00:27:35,863
+Ono miesza w głowie.
+
+301
+00:27:37,782 --> 00:27:41,160
+Powiedz, kim według ciebie jest Helena.
+
+302
+00:27:42,495 --> 00:27:45,623
+Pośrednikiem. Sprzedawcą.
+
+303
+00:27:45,706 --> 00:27:47,708
+Nie jest ani jednym, ani drugim.
+
+304
+00:27:47,792 --> 00:27:51,629
+To dlaczego miała to wspomnienie?
+
+305
+00:27:52,922 --> 00:27:54,632
+Nie widziałam go u niej.
+
+306
+00:27:55,674 --> 00:27:56,967
+Co na nim jest?
+
+307
+00:27:58,719 --> 00:28:00,304
+Nexus-1.
+
+308
+00:28:01,889 --> 00:28:04,141
+Nigdy o nich nie słyszałaś, co?
+
+309
+00:28:06,018 --> 00:28:08,479
+Modele replikantów, które znasz,
+
+310
+00:28:08,562 --> 00:28:10,856
+rozpoczynają się od Nexusa-4.
+
+311
+00:28:10,940 --> 00:28:15,694
+Ale wcześniej był ten pierwszy. Prototyp.
+
+312
+00:28:15,778 --> 00:28:19,740
+Silniejszy, mądrzejszy, a co najważniejsze
+
+313
+00:28:19,824 --> 00:28:23,619
+żyjący dłużej niż ktokolwiek z nas,
+kruchych ludzi.
+
+314
+00:28:24,662 --> 00:28:27,706
+Tyrell zbudował go, by przemierzał kosmos.
+
+315
+00:28:28,916 --> 00:28:31,377
+Kreował światy u kresu czasu.
+
+316
+00:28:32,837 --> 00:28:35,339
+Lecz bogów da się powołać jedynie kilku.
+
+317
+00:28:36,257 --> 00:28:38,759
+W panteonie mogą zasiadać tylko nieliczni.
+
+318
+00:28:39,635 --> 00:28:42,805
+A my nie zamierzamy
+odstąpić nikomu miejsca.
+
+319
+00:28:43,556 --> 00:28:45,516
+Więc zbudowaliśmy bezpieczniejsze,
+
+320
+00:28:46,892 --> 00:28:48,018
+mniejsze modele.
+
+321
+00:28:49,687 --> 00:28:52,398
+Właśnie to pałęta się teraz po ulicach.
+
+322
+00:28:53,190 --> 00:28:54,358
+Zwykłe mięso.
+
+323
+00:28:55,609 --> 00:28:57,194
+Ale to Nexus-1…
+
+324
+00:28:58,237 --> 00:29:01,449
+miał być tym, co dopiero nadejdzie.
+
+325
+00:29:03,117 --> 00:29:07,413
+To właśnie zawiera wspomnienie. Prototyp.
+
+326
+00:29:10,040 --> 00:29:11,876
+Chcecie wyprodukować ich więcej.
+
+327
+00:29:11,959 --> 00:29:13,586
+Nie, Cora.
+
+328
+00:29:13,669 --> 00:29:16,005
+Co się zbudowało, da się też zniszczyć.
+
+329
+00:29:16,755 --> 00:29:18,883
+Poznając ich genetyczne pochodzenie,
+
+330
+00:29:20,134 --> 00:29:23,929
+dowiemy się, jak ich zdekonstruować.
+Co do jednego.
+
+331
+00:29:24,013 --> 00:29:26,432
+Każdego replikanta. Każdy model.
+
+332
+00:29:26,515 --> 00:29:29,477
+Będziesz mogła wtedy zapomnieć o Meksyku.
+
+333
+00:29:29,560 --> 00:29:31,520
+Nie będziesz już musiała uciekać.
+
+334
+00:29:31,604 --> 00:29:33,731
+Ale musisz odnaleźć wspomnienie.
+
+335
+00:29:33,814 --> 00:29:36,609
+Nie. Już raz mnie im wystawiłeś.
+
+336
+00:29:38,360 --> 00:29:39,361
+W magazynie.
+
+337
+00:29:40,821 --> 00:29:42,656
+Wezwałeś tam łowców.
+
+338
+00:29:43,908 --> 00:29:49,038
+Mylisz się. Dopiero co wróciłem z kolonii.
+
+339
+00:29:50,122 --> 00:29:52,333
+Dlatego tu siedzę.
+
+340
+00:29:53,334 --> 00:29:55,961
+Żeby naprawił mi się ten jebany wzrok.
+
+341
+00:30:19,693 --> 00:30:20,694
+Co się stało?
+
+342
+00:30:21,862 --> 00:30:22,905
+Cora.
+
+343
+00:30:24,240 --> 00:30:25,449
+Co ci powiedział?
+
+344
+00:30:26,200 --> 00:30:28,035
+Ray chciał, żebym to była ja.
+
+345
+00:30:28,118 --> 00:30:29,245
+O czym ty mówisz?
+
+346
+00:30:30,162 --> 00:30:31,872
+Wskazał ci mnie.
+
+347
+00:30:32,957 --> 00:30:35,292
+Nie teraz. Nie tutaj.
+
+348
+00:30:36,293 --> 00:30:38,087
+To ty wezwałeś ich do magazynu!
+
+349
+00:30:39,213 --> 00:30:41,715
+Wiedziałeś, że tylko tak na to przystanę.
+
+350
+00:30:41,799 --> 00:30:44,635
+- Bo tylko ty mogłaś…
+- Prawie mnie złapali.
+
+351
+00:30:45,302 --> 00:30:46,971
+Zabiłam kogoś przez ciebie.
+
+352
+00:31:02,403 --> 00:31:03,404
+Marian!
+
+353
+00:31:06,865 --> 00:31:08,534
+Co tutaj robisz?
+
+354
+00:31:08,617 --> 00:31:12,454
+Pewnie kogoś ścigasz,
+skoro tak ci się śpieszy.
+
+355
+00:31:13,497 --> 00:31:16,125
+- Nie mogę teraz.
+- Wczoraj cię ubrałem.
+
+356
+00:31:16,959 --> 00:31:18,752
+Dziś się nawet nie przywitasz?
+
+357
+00:31:22,131 --> 00:31:23,465
+Co tutaj robisz?
+
+358
+00:31:25,926 --> 00:31:27,678
+Gdzie powinnaś być?
+
+359
+00:31:29,263 --> 00:31:30,598
+Jest z tobą Olwen?
+
+360
+00:31:31,515 --> 00:31:33,475
+Wczoraj nie wróciłyście do domu.
+
+361
+00:31:37,187 --> 00:31:38,981
+Nie ma jej tu.
+
+362
+00:31:39,064 --> 00:31:40,524
+Czemu nie jesteś z nią?
+
+363
+00:31:41,859 --> 00:31:43,277
+Muszę po nią lecieć.
+
+364
+00:31:43,360 --> 00:31:45,988
+Była tu, ale już wyszła.
+
+365
+00:31:46,780 --> 00:31:48,782
+Ach, była?
+
+366
+00:31:52,202 --> 00:31:53,329
+Tak.
+
+367
+00:32:57,851 --> 00:32:59,144
+Masz to wspomnienie?
+
+368
+00:32:59,228 --> 00:33:00,979
+Mieszkała tam jakaś rodzina.
+
+369
+00:33:01,063 --> 00:33:03,399
+Żadne z nich go nie widziało.
+
+370
+00:33:05,275 --> 00:33:06,902
+- I zjawili się inni.
+- Kto?
+
+371
+00:33:06,985 --> 00:33:10,239
+Dwoje. Olwen. Przybyła po Marka.
+
+372
+00:33:10,823 --> 00:33:12,616
+A gdzie on teraz jest?
+
+373
+00:33:12,700 --> 00:33:14,034
+Nie żyje.
+
+374
+00:33:15,494 --> 00:33:18,288
+Zaczekałam i widziałam, jak odlatywali.
+
+375
+00:33:18,372 --> 00:33:19,873
+Zabrali go ze sobą.
+
+376
+00:33:21,917 --> 00:33:23,377
+Olwen musiała go zabić.
+
+377
+00:33:23,460 --> 00:33:26,004
+A on chciał tylko, żeby mogła żyć.
+
+378
+00:33:26,088 --> 00:33:27,756
+Zakłócenia emocjonalne.
+
+379
+00:33:28,507 --> 00:33:30,551
+Zaniki poznawcze.
+
+380
+00:33:30,634 --> 00:33:33,220
+- To się zdarza pod koniec.
+- Nie mnie.
+
+381
+00:33:34,179 --> 00:33:35,389
+Ja nie chcę umierać.
+
+382
+00:33:44,440 --> 00:33:46,316
+Nie jesteś zły, że wróciłam sama?
+
+383
+00:33:47,317 --> 00:33:48,861
+Nie muszę.
+
+384
+00:33:50,320 --> 00:33:52,990
+Czas zmotywuje cię bardziej niż ja.
+
+385
+00:33:53,699 --> 00:33:55,576
+A teraz masz go już mniej.
+
+386
+00:33:58,287 --> 00:34:00,914
+Skoro Olwen znalazła Marka,
+to jest w tym dobra.
+
+387
+00:34:01,915 --> 00:34:03,459
+Pierwsza dorwie wspomnienie.
+
+388
+00:34:06,253 --> 00:34:08,005
+To musimy ją odnaleźć.
+
+389
+00:34:21,769 --> 00:34:25,522
+„Nie musisz umrzeć”.
+To właśnie powiedział Marek?
+
+390
+00:34:26,565 --> 00:34:28,776
+Usłyszał to od Juliusa.
+
+391
+00:34:28,859 --> 00:34:30,778
+I uwierzył w kłamstwo.
+
+392
+00:34:30,861 --> 00:34:33,447
+Yahya musi doprowadzić sprawę do końca.
+
+393
+00:34:33,530 --> 00:34:36,575
+Wiem już, jak się nazywa. Znajdę go.
+
+394
+00:34:38,076 --> 00:34:40,370
+Masz złe indeksowanie.
+
+395
+00:34:40,454 --> 00:34:41,747
+Jak złe?
+
+396
+00:34:42,623 --> 00:34:43,540
+Bardzo.
+
+397
+00:34:44,249 --> 00:34:46,210
+Musisz wszystko domknąć.
+
+398
+00:34:46,293 --> 00:34:47,920
+Stoisz nad przepaścią.
+
+399
+00:34:48,754 --> 00:34:52,758
+Wykorzystaj ostatnie dni,
+by przygotować się na to, co nadejdzie.
+
+400
+00:34:54,426 --> 00:34:55,636
+Marian to przejmie.
+
+401
+00:34:56,220 --> 00:34:58,347
+Czemu nie była dziś z tobą?
+
+402
+00:34:58,430 --> 00:35:01,266
+Bo była w rodziarni.
+Przeglądała wspomnienia.
+
+403
+00:35:01,350 --> 00:35:04,478
+Nie. Była na wybrzeżu
+w klinice aklimatyzacyjnej.
+
+404
+00:35:05,646 --> 00:35:07,815
+Może zrobiła sobie dzień wolny?
+
+405
+00:35:10,734 --> 00:35:13,195
+Yahya lepiej jej przypilnuje.
+
+406
+00:35:25,374 --> 00:35:27,876
+Jednostki w gotowości. Alarm taktyczny.
+
+407
+00:35:32,047 --> 00:35:34,049
+Serio nabrali się na te brednie?
+
+408
+00:35:35,551 --> 00:35:37,302
+Jebane palanty.
+
+409
+00:35:38,303 --> 00:35:40,556
+Daty śmierci nie da się zmienić.
+
+410
+00:35:40,639 --> 00:35:42,057
+Nikt tego nie potrafi.
+
+411
+00:35:46,353 --> 00:35:47,855
+Słuchaj.
+
+412
+00:35:47,938 --> 00:35:50,107
+Zostawiasz mi tu niezły burdel.
+
+413
+00:35:51,149 --> 00:35:55,404
+Muszę domknąć sprawę Janusza,
+a teraz 28 innych skurwieli wyparowało.
+
+414
+00:35:56,405 --> 00:35:58,615
+Postaraj się chociaż mi pomóc.
+
+415
+00:36:13,046 --> 00:36:14,256
+Skąd to masz?
+
+416
+00:36:16,800 --> 00:36:19,636
+Z mieszkania,
+w którym znaleziono ciało Janusza.
+
+417
+00:36:19,720 --> 00:36:21,597
+Czego tam szukał?
+
+418
+00:36:21,680 --> 00:36:25,058
+Uciekinierki. Tess Stanley.
+
+419
+00:36:25,142 --> 00:36:28,645
+Pracowała w magazynie.
+Tym samym, co doker.
+
+420
+00:36:28,729 --> 00:36:31,398
+Czyli ten typ, którego zabiła Marian.
+
+421
+00:36:31,481 --> 00:36:33,609
+Zdążyła uciec, ale zostawiła to.
+
+422
+00:36:33,692 --> 00:36:35,611
+Mam tu jej adres.
+
+423
+00:36:37,779 --> 00:36:39,114
+Poznajesz ją?
+
+424
+00:36:51,251 --> 00:36:53,086
+Patrzyłem na to.
+
+425
+00:37:00,135 --> 00:37:03,555
+POŁĄCZENIA Z KOLONIAMI
+
+426
+00:37:03,639 --> 00:37:04,848
+Dobrze.
+
+427
+00:37:05,557 --> 00:37:08,936
+Znalazłem jej akta i…
+
+428
+00:37:09,019 --> 00:37:12,898
+mamy jej dokumenty wyjazdowe
+oraz pierwotną aplikację.
+
+429
+00:37:12,981 --> 00:37:15,067
+- Należące do Marian Jessup?
+- Tak.
+
+430
+00:37:15,150 --> 00:37:16,526
+Pokaż jej zdjęcie.
+
+431
+00:37:18,445 --> 00:37:20,405
+Chyba nie mamy żadnego.
+
+432
+00:37:20,489 --> 00:37:22,240
+A w dokumentacji medycznej?
+
+433
+00:37:26,411 --> 00:37:27,621
+POBIERANIE DOKUMENTACJI
+
+434
+00:37:27,704 --> 00:37:28,956
+Jest.
+
+435
+00:38:20,757 --> 00:38:24,553
+Każdy chce mieć więcej! Pożyczka Slort.
+
+436
+00:38:24,636 --> 00:38:27,472
+Każdy spełnia warunki! Pożyczka Slort.
+
+437
+00:38:27,556 --> 00:38:29,683
+Coś, do czego warto wracać.
+
+438
+00:38:29,766 --> 00:38:32,853
+Twoi sąsiedzi już to mają,
+a teraz ty też możesz to mieć.
+
+439
+00:38:44,364 --> 00:38:45,574
+Znów cię wypuścili.
+
+440
+00:38:48,201 --> 00:38:49,786
+Bebeta jeszcze nie ma.
+
+441
+00:38:50,579 --> 00:38:52,539
+Nie wiem, kiedy wróci.
+
+442
+00:38:54,750 --> 00:38:56,251
+I co z tym Meksykiem?
+
+443
+00:38:57,294 --> 00:38:58,712
+To pustkowie.
+
+444
+00:38:58,795 --> 00:39:00,964
+Widziałeś się dziś z siostrą.
+
+445
+00:39:01,548 --> 00:39:04,509
+Jej też tu nie ma,
+jeśli planowałeś znowu łgać.
+
+446
+00:39:04,593 --> 00:39:06,720
+Uwierzyła w to, co chciała.
+
+447
+00:39:08,638 --> 00:39:10,015
+Jak większość ludzi.
+
+448
+00:39:10,098 --> 00:39:13,310
+Pomaga im to w wypieraniu tego, co pewne.
+
+449
+00:39:13,393 --> 00:39:14,561
+Czyli czego?
+
+450
+00:39:16,480 --> 00:39:18,065
+Przyjemna dziś noc.
+
+451
+00:39:19,816 --> 00:39:21,985
+Dlaczego więc jest tak cicho?
+
+452
+00:39:23,111 --> 00:39:29,284
+Taki kompleks ma pewnie z 3000 mieszkań.
+Mieści jakieś 8000 osób.
+
+453
+00:39:30,368 --> 00:39:34,956
+A nikt nie próbuje zaczerpnąć
+świeżego powietrza. Spojrzeć w gwiazdy.
+
+454
+00:39:36,083 --> 00:39:37,209
+Jest pusto.
+
+455
+00:39:38,376 --> 00:39:39,628
+Dlaczego?
+
+456
+00:39:40,212 --> 00:39:44,341
+Bo nie chcą widzieć,
+co się dzieje na zewnątrz.
+
+457
+00:39:46,760 --> 00:39:49,638
+Coraz mniej sąsiadów na korytarzach.
+
+458
+00:39:50,388 --> 00:39:53,183
+Nikt ich nie mija na schodach.
+
+459
+00:39:53,266 --> 00:39:57,979
+Tylko w zeszłym tygodniu kolejne
+dziesięć osób zesłano do kolonii.
+
+460
+00:39:58,063 --> 00:40:00,816
+Każdej nocy gaśnie następne okno.
+
+461
+00:40:02,567 --> 00:40:05,403
+I nikt nie chce tego widzieć.
+
+462
+00:40:05,487 --> 00:40:07,739
+A co niby mamy robić?
+
+463
+00:40:07,823 --> 00:40:09,616
+Nie ma już dokąd uciec.
+
+464
+00:40:12,160 --> 00:40:14,037
+Czemu więc tego nie zmienisz?
+
+465
+00:40:14,871 --> 00:40:18,834
+Ty jako jedyny z nich
+zdecydowałeś się wyjść tutaj.
+
+466
+00:40:23,463 --> 00:40:24,756
+Mogę zrobić więcej.
+
+467
+00:40:30,387 --> 00:40:31,513
+Jesteś pewien?
+
+468
+00:40:39,354 --> 00:40:41,481
+Przyszłość może znów należeć do nas.
+
+469
+00:41:27,694 --> 00:41:28,528
+Wróciłaś.
+
+470
+00:41:29,946 --> 00:41:31,781
+Chcę je jakoś odtworzyć.
+
+471
+00:41:33,408 --> 00:41:34,326
+Są stare.
+
+472
+00:41:34,409 --> 00:41:36,912
+Znalazłyśmy je z Olwen
+w Meksyku. Dasz radę?
+
+473
+00:41:37,621 --> 00:41:40,498
+Mamy parę modeli,
+które sobie z tym poradzą.
+
+474
+00:41:41,082 --> 00:41:42,083
+Zaczekaj.
+
+475
+00:42:24,251 --> 00:42:25,335
+Zatrzymaj tu.
+
+476
+00:42:46,564 --> 00:42:47,899
+Pochodzi stąd.
+
+477
+00:42:48,942 --> 00:42:51,236
+To wspomnienie któregoś z pracowników.
+
+478
+00:42:59,327 --> 00:43:00,412
+A to?
+
+479
+00:43:01,413 --> 00:43:03,081
+Pewnie zachodnie skrzydło.
+
+480
+00:43:03,164 --> 00:43:05,208
+Widać wieżę.
+
+481
+00:43:09,713 --> 00:43:11,172
+Idę wszczepiać implanty.
+
+482
+00:45:38,945 --> 00:45:41,114
+Jeszcze je oglądasz?
+
+483
+00:45:44,159 --> 00:45:45,827
+Trzeba mi było powiedzieć.
+
+484
+00:45:46,453 --> 00:45:49,122
+Miałam przekazać to wszystko Yahyi.
+
+485
+00:45:59,674 --> 00:46:00,967
+Nie wiedziałam.
+
+486
+00:46:02,844 --> 00:46:04,053
+Skąd mogłaś wiedzieć?
+
+487
+00:46:05,096 --> 00:46:06,473
+Zniknęłaś gdzieś.
+
+488
+00:46:09,476 --> 00:46:11,478
+Radziłabym się pośpieszyć.
+
+489
+00:46:11,561 --> 00:46:12,896
+Yahya jest niecierpliwy.
+
+490
+00:46:13,730 --> 00:46:16,232
+Czeka tylko, by cię pogrążyć.
+
+491
+00:46:18,818 --> 00:46:19,819
+Racja.
+
+492
+00:46:21,029 --> 00:46:22,572
+Ale jednak cię lubi.
+
+493
+00:46:24,073 --> 00:46:26,784
+Pomogłaś mu szukać
+tej uciekinierki z magazynu.
+
+494
+00:46:28,203 --> 00:46:30,997
+Przecież to właśnie powinnam robić.
+
+495
+00:46:38,338 --> 00:46:40,507
+Sama już nie wiem, co robisz.
+
+496
+00:46:42,842 --> 00:46:44,052
+A ty wiesz?
+
+497
+00:46:47,096 --> 00:46:48,348
+Przyszłam sprawdzić…
+
+498
+00:47:14,666 --> 00:47:17,752
+Jesteś jebanym człowiekiem.
+
+499
+00:47:23,925 --> 00:47:25,677
+Uciekinierką z magazynu.
+
+500
+00:47:35,979 --> 00:47:37,522
+Nie ma tu dla ciebie miejsca,
+
+501
+00:47:37,605 --> 00:47:39,482
+więc czego tu szukasz?
+
+502
+00:48:07,302 --> 00:48:08,720
+Wiem, czego chcesz.
+
+503
+00:48:11,639 --> 00:48:12,515
+Zdobędę to.
+
+504
+00:48:14,267 --> 00:48:16,894
+Nie musisz umrzeć.
+Zapewnię ci więcej czasu.
+
+505
+00:48:19,063 --> 00:48:20,940
+To jest na wspomnieniu Tyrella.
+
+506
+00:49:08,071 --> 00:49:09,197
+Gdzie ono jest?
+
+507
+00:49:11,658 --> 00:49:13,076
+Helena je zabrała.
+
+508
+00:49:15,119 --> 00:49:17,580
+Miała wspomnienie, którego szukał Marek.
+
+509
+00:49:19,374 --> 00:49:20,500
+Kim ona jest?
+
+510
+00:49:24,754 --> 00:49:26,756
+Kobietą, która mnie wychowała.
+
+511
+00:49:31,469 --> 00:49:33,680
+Wiem, gdzie ukryła to wspomnienie.
+
+512
+00:49:37,308 --> 00:49:38,393
+Gdzie?
+
+513
+00:49:40,978 --> 00:49:42,939
+Mogła tylko w jednym miejscu.
+
+514
+00:49:45,817 --> 00:49:46,901
+W domu.
+
+515
+00:51:35,259 --> 00:51:37,261
+Napisy: Piotr Stefanowski
+
+516
+00:51:37,345 --> 00:51:39,347
+Nadzór kreatywny nad tłumaczeniem
+Krzysztof Wollschlaeger
+
